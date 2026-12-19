@@ -21,7 +21,7 @@ temp=a[i];a[i]=a[j],a[j]=temp;
 printf("the sorted elements are \n");
 for(i=0;i<n;i++)
 {
-printf("%d",&a[i]);
+printf("%d",a[i]);
 }
 }
 }
