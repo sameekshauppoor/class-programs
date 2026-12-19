@@ -9,7 +9,7 @@ for(i=0;i<n;i++)
 {
 scanf("%d",&a[i]);
 }
-printf("the entered element are/n");
+printf("the entered element are\n");
 for(i=0;i<n;i++)
 {
 scanf("%d\t",&a[i]);
