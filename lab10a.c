@@ -14,7 +14,7 @@ printf("enter the participants:");
 scanf("%d",&n);
 for(i=0;i<n;i++)
 {
-printf("\n enter the details of participant%d\n",i++);
+printf("\n enter the details of participant%d\n",i+1);
 printf("enter the name:");
 scanf("%s",p[i].name);
 printf("enter enrollment id:");
