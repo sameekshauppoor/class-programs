@@ -11,14 +11,15 @@ return 0;
 }
 return 1;
 }
-void main()
+int main()
 {
 int key,res;
-printf("enter the numaric key:");
+printf("enter the numeric key:");
 scanf("%d",&key);
 res=prime(key);
 if(res==1)
 printf("%d is a prime number(validkey)",key);
 else
 printf("%d is not a prime number(invalid key)",key);
+return 0;
 }
