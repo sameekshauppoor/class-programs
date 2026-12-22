@@ -26,7 +26,7 @@ printf("matrix B is displayed as\n");
 print_matrix(b,q,p);
 printf("\n matrix multiplication\n");
 compute_matrix(a,b,c,m,n,q);
-("resultant matrix\n");
+printf("resultant matrix\n");
 print_matrix(c,m,q);
 }
 return 0;
