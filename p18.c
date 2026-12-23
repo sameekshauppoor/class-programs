@@ -9,5 +9,5 @@ scanf("%d",&t);
 printf("enter the value for rate of interest\n");
 scanf("%d",&r);
 si=(p*t*r)/100;
-printf("the simple intrest%d",si);
+printf("the simple interest%d",si);
 }
