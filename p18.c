@@ -3,11 +3,11 @@ void main()
 {
 float p,t,r,si;
 printf("enter the value for principal amount\n");
-scanf("%d",&p);
+scanf("%f",&p);
 printf("enter the value for time\n");
-scanf("%d",&t);
+scanf("%f",&t);
 printf("enter the value for rate of interest\n");
-scanf("%d",&r);
+scanf("%f",&r);
 si=(p*t*r)/100;
-printf("the simple interest%d",si);
+printf("the simple interest%f",si);
 }
