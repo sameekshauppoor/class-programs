@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
 int a[20],b[20],c[20],n,i;
 printf("enter the number of elements\n");
@@ -16,4 +16,5 @@ c[i]=a[i]+b[i];
 printf("the resultant array is\n");
 for(i=0;i<n;i++)
 printf("%d\n",c[i]);
+return 0;
 }
